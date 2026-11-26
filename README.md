@@ -2,10 +2,8 @@
 
 <p align="center">
   <b>Software Engineer graduated from UNICEN</b><br>
-  Javascript | Typescript | Angular <br>
-  Node.js | Express.Js | NestJS | REST | MongoDB | PostgreSQL <br>
-  GitHub Actions | Docker | Kubernetes | AWS <br>
-  Figma | WCAG | Responsive Design <br>
+  <b>Full-stack Engineer</b><br>
+  <b>Senior Angular Developer</b><br>
 </p>
 
 <p align="center">
