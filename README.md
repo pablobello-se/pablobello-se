@@ -55,12 +55,3 @@ I thrive in fast-paced, high-engineering-bar environments where scalability, con
 ![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
-
-## 🚀 Featured Projects
-
-| Project | What it is | Built with |
-|---------|-----------|------------|
-| [**E-wallet**](https://github.com/pablobello-se/e-wallet-minimal-angular) | Minimal e-wallet application with solid business rules | Typescript · Node.js · SQLite · Angular · TDD · Hexagonal Arquitecture |
-| [**Awesome NestJS**](https://github.com/pablobello-se/awesome-nestjs) | A curated list of awesome things related to NestJS - Contributor fork | Typescript · NestJS |
-| [**nodejs.org**](https://github.com/pablobello-se/nodejs.org) | NOde.js - Contributor fork | Javascript · Node.js |
-| [**Angular**](https://github.com/pablobello-se/angular) | Angular - Contributor fork | Typescript · Angular |
