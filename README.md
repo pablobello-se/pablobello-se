@@ -26,30 +26,44 @@ I thrive in fast-paced, high-engineering-bar environments where scalability, con
 
 ## 🧰 Tech Stack
 
-**Languages**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/Typecript-blue?logo=typescript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+**Frontend**
 
-**Frameworks & Tools**
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=gray)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![RxJs](https://img.shields.io/badge/RxJs-B7178C?logo=reactivex&logoColor=white)
+![NgRx](https://img.shields.io/badge/NgRx-BA2BD2?logo=ngrx&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-0F0F11?logo=angular&logoColor=white)
+![Nx](https://img.shields.io/badge/Nx-0C0C0D?logo=nx&logoColor=white)
+![Micro-frontends](https://img.shields.io/badge/Micro_Frontends-blue)
 
-![Angular](https://img.shields.io/badge/Angular-red?logo=angular&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?logo=bootstrap&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white)
-
-**Frameworks & Tools (backend)**
+**Backend**
 
 ![Node.js](https://img.shields.io/badge/Node.js-green?logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-green?logo=Express.js&logoColor=white)
-![NestJSjs](https://img.shields.io/badge/NestJS-red?logo=nestjs&logoColor=white)
-
-**Data & Cloud**
-
+![Express.js](https://img.shields.io/badge/Express.js-0A0A0A?logo=express&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4479A1?logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4479A1?logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+
+**Testing**
+
+![Playwright](https://img.shields.io/badge/Playwright-68BC71)
+![Cypress](https://img.shields.io/badge/Cypress-69D3A7?logo=cypress&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?logo=jest&logoColor=white)
+![Protractor](https://img.shields.io/badge/Protractor-ED163A?logo=protractor&logoColor=white)
+
+**UX & A11y**
+
+![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white) 
+![WCAG](https://img.shields.io/badge/WCAG-blue)
+![Responsive-Design](https://img.shields.io/badge/Responsive_Design-blue)
+
+**DevOps**
+
+![Git](https://img.shields.io/badge/Git-80B3FF?logo=gitforwindows&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?logo=jenkins&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-6172FF?logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-F38020)
+
