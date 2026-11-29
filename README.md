@@ -48,10 +48,10 @@ I thrive in fast-paced, high-engineering-bar environments where scalability, con
 
 **Testing**
 
-![Playwright](https://img.shields.io/badge/Playwright-68BC71)
 ![Cypress](https://img.shields.io/badge/Cypress-69D3A7?logo=cypress&logoColor=white)
 ![Jest](https://img.shields.io/badge/Jest-C21325?logo=jest&logoColor=white)
 ![Protractor](https://img.shields.io/badge/Protractor-ED163A?logo=protractor&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-68BC71)
 
 **UX & A11y**
 
