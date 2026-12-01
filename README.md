@@ -59,6 +59,11 @@ I thrive in fast-paced, high-engineering-bar environments where scalability, con
 ![WCAG](https://img.shields.io/badge/WCAG-blue)
 ![Responsive-Design](https://img.shields.io/badge/Responsive_Design-blue)
 
+**CMS**
+
+![Contentful](https://img.shields.io/badge/Contentful-2478CC?logo=contentful&logoColor=white) 
+![Wordpress](https://img.shields.io/badge/Wordpress-21759B?logo=wordpress&logoColor=white) 
+
 **DevOps**
 
 ![Git](https://img.shields.io/badge/Git-80B3FF?logo=gitforwindows&logoColor=white)
