@@ -66,7 +66,6 @@ I thrive in fast-paced, high-engineering-bar environments where scalability, con
 
 **DevOps**
 
-![Git](https://img.shields.io/badge/Git-80B3FF?logo=gitforwindows&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?logo=jenkins&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-6172FF?logo=docker&logoColor=white)
