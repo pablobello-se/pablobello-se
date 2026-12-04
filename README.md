@@ -34,8 +34,9 @@ I thrive in fast-paced, high-engineering-bar environments where scalability, con
 ![RxJs](https://img.shields.io/badge/RxJs-B7178C?logo=reactivex&logoColor=white)
 ![NgRx](https://img.shields.io/badge/NgRx-BA2BD2?logo=ngrx&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-0F0F11?logo=angular&logoColor=white)
-![Nx](https://img.shields.io/badge/Nx-0C0C0D?logo=nx&logoColor=white)
 ![Micro-frontends](https://img.shields.io/badge/Micro_Frontends-blue)
+![Nx](https://img.shields.io/badge/Nx-0C0C0D?logo=nx&logoColor=white)
+![Storybook](https://img.shields.io/badge/Storybook-FF4785?logo=storybook&logoColor=white)
 
 **Backend**
 
@@ -53,7 +54,7 @@ I thrive in fast-paced, high-engineering-bar environments where scalability, con
 ![Protractor](https://img.shields.io/badge/Protractor-ED163A?logo=protractor&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-68BC71)
 
-**UX & A11y**
+**UX & Accessibility**
 
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white) 
 ![WCAG](https://img.shields.io/badge/WCAG-blue)
