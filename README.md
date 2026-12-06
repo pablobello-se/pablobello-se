@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Pablo Bello 👋</h1>
+<h1 align="center">Pablo Bello</h1>
 
 <p align="center">
   <b>Software Engineer graduated from UNICEN</b><br>
@@ -9,66 +9,47 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/pablogbello/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:pablo.bello.se@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?logo=gmail&logoColor=white" alt="Email"></a>
+  <!-- Descomentar cuando tenga el portfolio y el CV publicados:
+  <a href="https://TU-PORTFOLIO"><img src="https://img.shields.io/badge/Portfolio-111827?logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://TU-CV.pdf"><img src="https://img.shields.io/badge/CV-PDF-4B5563" alt="CV"></a>
+  -->
 </p>
 
 ---
 
-## 🧑‍💻 About Me
+## About
 
-Software Engineer and Senior Angular engineer with 8+ years building web applications and enterprise-scale systems. <br>
-I have delivered front-end work for big clients, such as: <b>United Airlines, Deloitte, Ernst & Young, Disney, and Invenco by GVR<b>. <br>
-My focus is the Angular ecosystem — reactive architectures, micro-frontends, and performance — paired with solid testing <br>
-strategies (Playwright, Jest) and clean, maintainable code. <br>
-I value clear communication and cross-functional collaboration, and I enjoy mentoring and raising engineering standards <br>
-within the teams I join.<br>
-
+Senior Angular-focused Full-Stack Engineer with 8+ years building enterprise-scale web applications for clients including
+**United Airlines, Deloitte, Ernst & Young, Disney and Invenco by GVR**.
+On the front end, I specialize in the Angular ecosystem (RxJS, Signals, micro-frontends, performance) with solid testing (Playwright, Jest).
+On the back end, I build REST APIs and real-time services with Node.js, Express and NestJS on PostgreSQL, from JWT authentication and data modeling to end-to-end testing and Dockerized CI/CD.
+I mentor engineers and raise team standards, which has meant faster delivery and fewer regressions in production. 
 I thrive in fast-paced, high-engineering-bar environments where scalability, concurrency, and clean architecture are paramount.<br>
 
-## 🧰 Tech Stack
+## What I bring
 
+- **Frontend architecture:** Angular (v2 → v20), reactive state with RxJS, Signals and NgRx, micro-frontends, Nx monorepos
+- **Quality:** unit and E2E testing (Jest, Playwright, Cypress), static code analysis and CI/CD
+- **UX & accessibility:** WCAG, responsive design, Figma prototyping, reusable component libraries
+- **Full-stack:** REST APIs with Node.js and NestJS on PostgreSQL, feature work from API contract to UI
+- **Cross-platform:** PWAs, Ionic and Electron
 
-**Frontend**
+## Tech
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=gray)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![RxJs](https://img.shields.io/badge/RxJs-B7178C?logo=reactivex&logoColor=white)
-![NgRx](https://img.shields.io/badge/NgRx-BA2BD2?logo=ngrx&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-0F0F11?logo=angular&logoColor=white)
-![Micro-frontends](https://img.shields.io/badge/Micro_Frontends-blue)
-![Nx](https://img.shields.io/badge/Nx-0C0C0D?logo=nx&logoColor=white)
-![Storybook](https://img.shields.io/badge/Storybook-FF4785?logo=storybook&logoColor=white)
+### Frontend
+<img src="https://skillicons.dev/icons?i=angular,ts,js,rxjs,sass,html,css,figma" alt="Frontend" /><br>
+**(Also: Angular Universal (SSR), NgRx, Nx, Storybook, WCAG)**<br>
 
-**Backend**
+### Testing
+<img src="https://skillicons.dev/icons?i=cypress,jest" alt="Testing" /><br>
+**(Also: Playwright)**<br>
 
-![Node.js](https://img.shields.io/badge/Node.js-green?logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-0A0A0A?logo=express&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4479A1?logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4479A1?logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+### CMS
+<img src="https://skillicons.dev/icons?i=wordpress" alt="CMS" /><br>
+**(Also: Contentful)**<br>
 
-**Testing**
+### Backend
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,postgres,mysql,mongodb" alt="Backend" />
 
-![Cypress](https://img.shields.io/badge/Cypress-69D3A7?logo=cypress&logoColor=white)
-![Jest](https://img.shields.io/badge/Jest-C21325?logo=jest&logoColor=white)
-![Protractor](https://img.shields.io/badge/Protractor-ED163A?logo=protractor&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-68BC71)
-
-**UX & Accessibility**
-
-![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white) 
-![WCAG](https://img.shields.io/badge/WCAG-blue)
-![Responsive-Design](https://img.shields.io/badge/Responsive_Design-blue)
-
-**CMS**
-
-![Contentful](https://img.shields.io/badge/Contentful-2478CC?logo=contentful&logoColor=white) 
-![Wordpress](https://img.shields.io/badge/Wordpress-21759B?logo=wordpress&logoColor=white) 
-
-**DevOps**
-
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?logo=jenkins&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-6172FF?logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-F38020)
-
+### DevOps
+<img src="https://skillicons.dev/icons?i=git,githubactions,jenkins,grafana,docker,aws" alt="DevOps" /><br>
