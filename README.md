@@ -26,30 +26,14 @@ On the back end, I build REST APIs and real-time services with Node.js, Express 
 I mentor engineers and raise team standards, which has meant faster delivery and fewer regressions in production. 
 I thrive in fast-paced, high-engineering-bar environments where scalability, concurrency, and clean architecture are paramount.<br>
 
-## What I bring
-
-- **Frontend architecture:** Angular (v2 → v20), reactive state with RxJS, Signals and NgRx, micro-frontends, Nx monorepos
-- **Quality:** unit and E2E testing (Jest, Playwright, Cypress), static code analysis and CI/CD
-- **UX & accessibility:** WCAG, responsive design, Figma prototyping, reusable component libraries
-- **Full-stack:** REST APIs with Node.js and NestJS on PostgreSQL, feature work from API contract to UI
-- **Cross-platform:** PWAs, Ionic and Electron
-
 ## Tech
-
-### Frontend
-<img src="https://skillicons.dev/icons?i=angular,ts,js,rxjs,sass,html,css,figma" alt="Frontend" /><br>
-**(Also: Angular Universal (SSR), NgRx, Nx, Storybook, WCAG)**<br>
-
-### Testing
-<img src="https://skillicons.dev/icons?i=cypress,jest" alt="Testing" /><br>
-**(Also: Playwright)**<br>
-
-### CMS
-<img src="https://skillicons.dev/icons?i=wordpress" alt="CMS" /><br>
-**(Also: Contentful)**<br>
-
-### Backend
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,postgres,mysql,mongodb" alt="Backend" />
-
-### DevOps
-<img src="https://skillicons.dev/icons?i=git,githubactions,jenkins,grafana,docker,aws" alt="DevOps" /><br>
+ 
+| | |
+| --- | --- |
+| **Frontend** | Angular, TypeScript, JavaScript, RxJS, NgRx, Signals, Nx, Sass, HTML5, CSS, Storybook |
+| **UX & Accessibility** | WCAG, responsive design, Figma |
+| **Testing** | Playwright, Cypress, Jest |
+| **Backend & Data** | Node.js, NestJS, Express, REST, PostgreSQL, MySQL, MongoDB |
+| **DevOps** | Git, GitHub Actions, Jenkins, Docker, AWS, Grafana |
+| **Cross-platform** | PWAs, Ionic, Electron |
+| **Also** | Contentful (headless CMS) |
