@@ -32,7 +32,7 @@ I thrive in fast-paced, high-engineering-bar environments where scalability, con
 | --- | --- |
 | **Frontend** | Angular, TypeScript, JavaScript, RxJS, NgRx, Signals, Nx, Sass, HTML5, CSS, Storybook |
 | **UX & Accessibility** | WCAG, responsive design, Figma |
-| **Testing** | Playwright, Cypress, Jest |
+| **Testing** | Playwright, Cypress, Jest, Vitest |
 | **Backend & Data** | Node.js, NestJS, Express, REST, PostgreSQL, MySQL, MongoDB |
 | **DevOps** | Git, GitHub Actions, Jenkins, Docker, AWS, Grafana |
 | **Cross-platform** | PWAs, Ionic, Electron |
