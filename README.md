@@ -34,6 +34,7 @@ I thrive in fast-paced, high-engineering-bar environments where scalability, con
 | **UX & Accessibility** | WCAG, responsive design, Figma |
 | **Testing** | Playwright, Cypress, Jest, Vitest |
 | **Backend & Data** | Node.js, NestJS, Express, REST, PostgreSQL, MySQL, MongoDB |
-| **DevOps** | Git, GitHub Actions, Jenkins, Docker, AWS, Grafana |
+| **CI/CD** | Git, GitHub Actions, Jenkins, Harness, SonarQube |
+| **Cloud & Containers** | Docker, AWS |
 | **Cross-platform** | PWAs, Ionic, Electron |
 | **Also** | Contentful (headless CMS) |
