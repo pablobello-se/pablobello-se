@@ -37,4 +37,4 @@ I thrive in fast-paced, high-engineering-bar environments where scalability, con
 | **CI/CD** | Git, GitHub Actions, Jenkins, Harness, SonarQube |
 | **Cloud & Containers** | Docker, AWS |
 | **Cross-platform** | PWAs, Ionic, Electron |
-| **Also** | Contentful (headless CMS) |
+| **CMS & SEO** | Contentful (headless CMS), SSR & SSG, SEO, Core Web Vitals |
